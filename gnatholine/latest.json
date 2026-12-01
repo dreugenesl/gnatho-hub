@@ -1,14 +1,14 @@
 {
   "product": "GnathoLine",
-  "version": "1.0.9",
-  "published": "2026-11-24",
-  "notes": "Лінійні значки замість емодзі по всій програмі; КТ: значки на плитках боксів, кнопки на темній палітрі; сплінт: розділи «Сегментація» і «Корекція FDI», повторна сегментація зубів; Cadiax: розрізи перенесено в оверлей на сцені.",
+  "version": "1.0.10",
+  "published": "2026-12-01",
+  "notes": "Модуль 1 (крива Шпеє): експорт в один клік (меню «Експорт» або ⌘E) — SpeeR, SpeeL, WilsonR, WilsonL і Calote (сфери, обрізані нахилом, R+L разом) окремими STL у вибрану папку.",
   "notes_url": "https://gnathohub.com/gnatholine/download/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.9/GnathoLine-1.0.9-mac.pkg",
-      "size": 1073625167,
-      "sha256": "28c09cbf4b2bee202b48ac259835d48664c62a2f6882ca47395553da44a4fdcd"
+      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.10/GnathoLine-1.0.10-mac.pkg",
+      "size": 1073650431,
+      "sha256": "29c5d2babd8d63f39894a9e09d49cf090b99565bc549e1fe2de85d513c96b826"
     },
     "win64-full": {
       "note": "Завантажити ВСІ файли в одну теку, запустити Setup.exe",
@@ -34,12 +34,17 @@
       ]
     },
     "win64": {
-      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.9/GnathoLine-1.0.9-win64-Setup.exe",
-      "size": 109937032,
-      "sha256": "8b3074edf00ba056b338c7bcf08a975fe18d5361c7cab5eb99456a68843fa8e1"
+      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.10/GnathoLine-1.0.10-win64-Setup.exe",
+      "size": 109942295,
+      "sha256": "a3e39b72cb33fa8835ae27e0c991d03acc32539e812dbebc3fadf0c32fb168f6"
     }
   },
   "history": [
+    {
+      "version": "1.0.10",
+      "published": "2026-12-01",
+      "notes": "Модуль 1 (крива Шпеє): експорт в один клік (меню «Експорт» або ⌘E) — SpeeR, SpeeL, WilsonR, WilsonL і Calote (сфери, обрізані нахилом, R+L разом) окремими STL у вибрану папку."
+    },
     {
       "version": "1.0.9",
       "published": "2026-11-24",

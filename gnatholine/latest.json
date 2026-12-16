@@ -1,14 +1,14 @@
 {
   "product": "GnathoLine",
-  "version": "1.0.10",
-  "published": "2026-12-01",
-  "notes": "Модуль 1 (крива Шпеє): експорт в один клік (меню «Експорт» або ⌘E) — SpeeR, SpeeL, WilsonR, WilsonL і Calote (сфери, обрізані нахилом, R+L разом) окремими STL у вибрану папку.",
+  "version": "1.0.11",
+  "published": "2026-12-16",
+  "notes": "Нове оформлення інтерфейсу: оновлена тема, картки модулів і налаштування, шрифт Manrope. Капи: відбитковий шаблон all-on-4/6 (🔩), пензлі скульпту на новому рушії. Артикулятор: прапорець «Змінювати L і R разом» для SCI, Беннета та ISS.",
   "notes_url": "https://gnathohub.com/gnatholine/download/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.10/GnathoLine-1.0.10-mac.pkg",
-      "size": 1073650431,
-      "sha256": "29c5d2babd8d63f39894a9e09d49cf090b99565bc549e1fe2de85d513c96b826"
+      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.11/GnathoLine-1.0.11-mac.pkg",
+      "size": 1080611583,
+      "sha256": "fa5341b2d1b5262bb38c47705c3dcbd96db3dc999a7582a63c6341bb83f026c5"
     },
     "win64-full": {
       "note": "Завантажити ВСІ файли в одну теку, запустити Setup.exe",
@@ -34,12 +34,17 @@
       ]
     },
     "win64": {
-      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.10/GnathoLine-1.0.10-win64-Setup.exe",
-      "size": 109942295,
-      "sha256": "a3e39b72cb33fa8835ae27e0c991d03acc32539e812dbebc3fadf0c32fb168f6"
+      "url": "https://github.com/dreugenesl/gnatho-hub/releases/download/gnatholine-v1.0.11/GnathoLine-1.0.11-win64-Setup.exe",
+      "size": 115849642,
+      "sha256": "80b449a40059c870655fa3280c0b7b0c9101eb890973c5b3c82b318d900a2de4"
     }
   },
   "history": [
+    {
+      "version": "1.0.11",
+      "published": "2026-12-16",
+      "notes": "Нове оформлення інтерфейсу: оновлена тема, картки модулів і налаштування, шрифт Manrope. Капи: відбитковий шаблон all-on-4/6 (🔩), пензлі скульпту на новому рушії. Артикулятор: прапорець «Змінювати L і R разом» для SCI, Беннета та ISS."
+    },
     {
       "version": "1.0.10",
       "published": "2026-12-01",
